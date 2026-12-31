@@ -1,6 +1,6 @@
 /* Fakka service worker. tools/pwa-build.mjs fills in VERSION and PRECACHE. */
 /* eslint-disable no-restricted-globals */
-const VERSION = '5e4c676159c1';
+const VERSION = '3c2dedb30dd4';
 const PRECACHE = [
  "./",
  "3d/bills.webp",
@@ -18,13 +18,13 @@ const PRECACHE = [
  "3d/outings.webp",
  "3d/shopping.webp",
  "3d/transport.webp",
- "_expo/static/js/web/index-53c0aa19714decb9820c216386944f8f.js",
+ "_expo/static/js/web/index-a6d20c1499d55f4888bba321cf4a09be.js",
  "_expo/static/js/web/ocrReader-e53ad6582af0730d3a718585bbce447b.js",
  "favicon.ico",
- "icons/apple-touch-icon.png",
- "icons/icon-192.png",
- "icons/icon-512.png",
- "icons/maskable-512.png",
+ "icons/jar-192.png",
+ "icons/jar-512.png",
+ "icons/jar-apple-180.png",
+ "icons/jar-maskable-512.png",
  "manifest.webmanifest"
 ];
 const APP_CACHE = `fakka-app-${VERSION}`;
