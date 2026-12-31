@@ -1,14 +1,25 @@
 /* Fakka service worker. tools/pwa-build.mjs fills in VERSION and PRECACHE. */
 /* eslint-disable no-restricted-globals */
-const VERSION = 'c8ebfb60ede5';
+const VERSION = 'e90e3f40065a';
 const PRECACHE = [
  "./",
- "_expo/static/js/web/index-c1418193f473e314ed931e02aab152fb.js",
- "_expo/static/js/web/ocrReader-b7a41cb78ac1dc5d3ed342ea149d8d3a.js",
- "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/400Regular/IBMPlexSansArabic_400Regular.ba73b8c18f3ecabea995bfe7535607e1.ttf",
- "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/500Medium/IBMPlexSansArabic_500Medium.daa38886b4ccd0f6e51cf6d2f5c6fb92.ttf",
- "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/600SemiBold/IBMPlexSansArabic_600SemiBold.719a0ad23789571b3e5f40f95e50c791.ttf",
- "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/700Bold/IBMPlexSansArabic_700Bold.db14cbdd87f0e4ad48c703f5313038f3.ttf",
+ "3d/bills.webp",
+ "3d/camera.webp",
+ "3d/care.webp",
+ "3d/coins.webp",
+ "3d/dining.webp",
+ "3d/education.webp",
+ "3d/family.webp",
+ "3d/fuel.webp",
+ "3d/groceries.webp",
+ "3d/health.webp",
+ "3d/home.webp",
+ "3d/other.webp",
+ "3d/outings.webp",
+ "3d/shopping.webp",
+ "3d/transport.webp",
+ "_expo/static/js/web/index-16134c5790698227f81edaea7f816eda.js",
+ "_expo/static/js/web/ocrReader-33f10ffec3e87e930a33fb45ad5e6f1c.js",
  "favicon.ico",
  "icons/apple-touch-icon.png",
  "icons/icon-192.png",
