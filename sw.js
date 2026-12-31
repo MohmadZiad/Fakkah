@@ -1,6 +1,6 @@
 /* Fakka service worker. tools/pwa-build.mjs fills in VERSION and PRECACHE. */
 /* eslint-disable no-restricted-globals */
-const VERSION = '37b35f9c742b';
+const VERSION = 'af77ad32a2cb';
 const PRECACHE = [
  "./",
  "3d/bills.webp",
@@ -18,8 +18,8 @@ const PRECACHE = [
  "3d/outings.webp",
  "3d/shopping.webp",
  "3d/transport.webp",
- "_expo/static/js/web/index-b20e339f776068df84351acc50808eb1.js",
- "_expo/static/js/web/ocrReader-67ecc3c07973b9e16ad39094da20f318.js",
+ "_expo/static/js/web/index-63e05c0d1bb07dec06525bba0b5b60e5.js",
+ "_expo/static/js/web/ocrReader-ef3630e604d7c76408243264ed304644.js",
  "favicon.ico",
  "icons/jar-192.png",
  "icons/jar-512.png",
