@@ -1,9 +1,9 @@
 /* Fakka service worker. tools/pwa-build.mjs fills in VERSION and PRECACHE. */
 /* eslint-disable no-restricted-globals */
-const VERSION = 'cf1ff737b3e3';
+const VERSION = 'b0bdc5de74be';
 const PRECACHE = [
  "./",
- "_expo/static/js/web/index-b7013221cda211f78ac4b87f57cf6ec6.js",
+ "_expo/static/js/web/index-9e44a93037c4700e8940f376935eb9d9.js",
  "_expo/static/js/web/ocrReader-33ab3235d80d5ba0aa0e614b37e0080b.js",
  "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/400Regular/IBMPlexSansArabic_400Regular.ba73b8c18f3ecabea995bfe7535607e1.ttf",
  "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/500Medium/IBMPlexSansArabic_500Medium.daa38886b4ccd0f6e51cf6d2f5c6fb92.ttf",
@@ -52,7 +52,7 @@ async function networkFirstPage(req) {
   const c = await caches.open(APP_CACHE);
   try {
     const res = await Promise.race([
-      fetch(req),
+      fetch(req, { cache: 'no-cache' }), // ask the server each time, so an update shows on the next open
       new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 3500)),
     ]);
     if (res.ok) c.put(INDEX, res.clone());
