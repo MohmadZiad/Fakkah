@@ -1,10 +1,10 @@
 /* Fakka service worker. tools/pwa-build.mjs fills in VERSION and PRECACHE. */
 /* eslint-disable no-restricted-globals */
-const VERSION = 'b0e8fac34104';
+const VERSION = 'cf1ff737b3e3';
 const PRECACHE = [
  "./",
- "_expo/static/js/web/index-0ccff18b31bd59eace07719554071269.js",
- "_expo/static/js/web/ocrReader-3a4e0a01c9cee5b09101e5e446130e7a.js",
+ "_expo/static/js/web/index-b7013221cda211f78ac4b87f57cf6ec6.js",
+ "_expo/static/js/web/ocrReader-33ab3235d80d5ba0aa0e614b37e0080b.js",
  "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/400Regular/IBMPlexSansArabic_400Regular.ba73b8c18f3ecabea995bfe7535607e1.ttf",
  "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/500Medium/IBMPlexSansArabic_500Medium.daa38886b4ccd0f6e51cf6d2f5c6fb92.ttf",
  "assets/node_modules/@expo-google-fonts/ibm-plex-sans-arabic/600SemiBold/IBMPlexSansArabic_600SemiBold.719a0ad23789571b3e5f40f95e50c791.ttf",
